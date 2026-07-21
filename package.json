@@ -1,0 +1,21 @@
+{
+  "name": "javascript-programming-problems",
+  "version": "1.0.0",
+  "description": "A collection of console-based JavaScript Programming Problems",
+  "keywords": [
+    "jest",
+    "JavaScript",
+    "console-programs",
+    "programming-problems"
+  ],
+  "license": "MIT",
+  "author": "Hillary Mwaniki",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
