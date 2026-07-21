@@ -4,5 +4,5 @@
 
 ## **What is Contained inside the Repo**
  - Document containing Sets of selected real-world problem scenarios with increasing levels of difficulty
- - Unit Tested Human written code to solidify the concept of Unit Testing at an early stage
+ - Solved Unit Tested Human written code to solidify the concept of Unit Testing at an early stage
 
