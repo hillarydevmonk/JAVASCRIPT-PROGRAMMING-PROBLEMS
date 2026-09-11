@@ -1,21 +1,25 @@
 {
   "name": "javascript-programming-problems",
   "version": "1.0.0",
-  "description": "A collection of console-based JavaScript Programming Problems",
+  "description": "A Repo containing a selection of JavaScript Programming problems",
   "keywords": [
-    "jest",
+    "Core",
     "JavaScript",
-    "console-programs",
-    "programming-problems"
+    "ProgrammingProblems"
   ],
+  "homepage": "https://github.com/hillarydevmonk/JAVASCRIPT-PROGRAMMING-PROBLEMS#readme",
+  "bugs": {
+    "url": "https://github.com/hillarydevmonk/JAVASCRIPT-PROGRAMMING-PROBLEMS/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hillarydevmonk/JAVASCRIPT-PROGRAMMING-PROBLEMS.git"
+  },
   "license": "MIT",
   "author": "Hillary Mwaniki",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "jest"
-  },
-  "devDependencies": {
-    "jest": "^30.4.2"
+    "test": "npx jest"
   }
 }
